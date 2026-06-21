@@ -1,0 +1,100 @@
+[
+    {
+        "desc": "BC1 a) No of Up stoke/min",
+        "wti": "Check no of Upstock/min",
+        "hti": "Check no of Upstock/min",
+        "action": "Correct it",
+        "expRes": "6 - 12"
+    },
+    {
+        "desc": "BC1 b)No of Down stoke/min",
+        "wti": "Check no of Down stoke/min",
+        "hti": "Check no of Down stoke/min",
+        "action": "Correct it",
+        "expRes": "6 - 12"
+    },
+    {
+        "desc": "BC1 Pump stoke condition",
+        "wti": "Check Pump stoke condition",
+        "hti": "Check Pump stoke condition",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 Piston Rod Scrolling marks",
+        "wti": "Check Piston Rod Scrolling marks",
+        "hti": "Check Piston Rod Scrolling marks",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 Throat Seal Leakage",
+        "wti": "Check Throat Seal Leakage",
+        "hti": "Check Throat Seal Leakage",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 Rusting",
+        "wti": "Check Rusting",
+        "hti": "Check Rusting",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 a)bolts",
+        "wti": "Check a)bolts",
+        "hti": "Check a)bolts",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 b)Air motor Shaft",
+        "wti": "Check b)Air motor Shaft",
+        "hti": "Check b)Air motor Shaft",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 Air Pressure (bar)",
+        "wti": "Check Air Pressure (bar)",
+        "hti": "Check Air Pressure (bar)",
+        "action": "Correct it",
+        "expRes": "2 - 2.5"
+    },
+    {
+        "desc": "BC1 Pressure at Filter IN (bar)",
+        "wti": "Check Pressure at Filter IN (bar)",
+        "hti": "Check Pressure at Filter IN (bar)",
+        "action": "Correct it",
+        "expRes": "5.5 - 6.5"
+    },
+    {
+        "desc": "BC1 Pressure at Filter OUT (bar)",
+        "wti": "Check Pressure at Filter OUT (bar)",
+        "hti": "Check Pressure at Filter OUT (bar)",
+        "action": "Correct it",
+        "expRes": "5.5 - 6"
+    },
+    {
+        "desc": "BC1 Δ Pressure",
+        "wti": "Check Δ Pressure",
+        "hti": "Check Δ Pressure",
+        "action": "Correct it",
+        "expRes": "0 - 0.5"
+    },
+    {
+        "desc": "BC1 b)Air motor Shaft",
+        "wti": "Check b)Air motor Shaft",
+        "hti": "Check b)Air motor Shaft",
+        "action": "Correct it",
+        "expRes": "Ok"
+    },
+    {
+        "desc": "BC1 b)Air motor Shaft",
+        "wti": "Check b)Air motor Shaft",
+        "hti": "Check b)Air motor Shaft",
+        "action": "Correct it",
+        "expRes": "Ok"
+    }
+]
